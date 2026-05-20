@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Top Man Collection — Heritage menswear, tailored in Peshawar</title>
+  <meta name="description" content="The Top Man Collection. Sherwanis, prince coats, shalwar kameez and western tailoring for the well-dressed man. Town Tower, Peshawar — open daily 9am to 11pm." />
+  <meta name="theme-color" content="#1B1411" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+
+  <!-- ============ Page loader ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__monogram">
+      <span class="loader__t">T</span><span class="loader__m">M</span><span class="loader__c">C</span>
+    </div>
+    <div class="loader__line"><span></span></div>
+  </div>
+
+  <!-- ============ Utility bar ============ -->
+  <div class="utility-bar" role="region" aria-label="Showroom information">
+    <div class="utility-bar__inner">
+      <span><strong>Open today</strong> · 9am – 11pm</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>Town Tower, Jehangir Abad — Peshawar</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span><a href="tel:+923107744443">+92 310 7744443</a></span>
+    </div>
+  </div>
+
+  <!-- ============ Header ============ -->
+  <header class="header" id="site-header">
+    <button class="header__menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a class="header__wordmark" href="#top" aria-label="The Top Man Collection — home">
+      <span class="header__wordmark-mark">TMC</span>
+      <span class="header__wordmark-name">The Top Man Collection</span>
+    </a>
+
+    <nav class="header__nav" aria-label="Primary">
+      <a href="#sherwani">Sherwani</a>
+      <a href="#prince-coat">Prince Coat</a>
+      <a href="#kameez">Shalwar Kameez</a>
+      <a href="#waistcoat">Waistcoat</a>
+      <a href="#western">Western</a>
+      <a href="#plus" class="header__nav-feature">Plus Size</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="header__call" href="tel:+923107744443" aria-label="Call the showroom">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        <span>Call</span>
+      </a>
+      <a class="header__cta" href="#visit">Visit Showroom</a>
+    </div>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <a href="#sherwani">Sherwani</a>
+    <a href="#prince-coat">Prince Coat</a>
+    <a href="#kameez">Shalwar Kameez</a>
+    <a href="#waistcoat">Waistcoat</a>
+    <a href="#western">Western</a>
+    <a href="#plus">Plus Size</a>
+    <hr/>
+    <a href="#visit">Visit Showroom</a>
+    <a href="tel:+923107744443">+92 310 7744443</a>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__bg" aria-hidden="true">
+        <img class="hero__bg-img"
+             src="https://lh3.googleusercontent.com/017Nw5U0h3Rw2cfzhT36NUmbfFk7uXsHvavOVrJnX9NLhT_oM-w4QumTN7ROWClhb28EE8UiBudrkBxA=s2000"
+             alt=""
+             loading="eager"
+             onerror="this.style.display='none'"/>
+        <div class="hero__bg-vignette"></div>
+        <div class="hero__bg-grain"></div>
+      </div>
+
+      <div class="hero__inner">
+        <p class="kicker kicker--light">Established in Peshawar · Tailored for the well-dressed man</p>
+
+        <h1 class="hero__title" data-split>
+          The Top Man
+          <em>Collection</em>
+        </h1>
+
+        <p class="hero__urdu" aria-hidden="true">ٹاپ مین کلیکشن</p>
+
+        <p class="hero__sub">
+          Sherwanis and prince coats for the wedding day. Shalwar kameez,
+          waistcoats and western tailoring for every day after. Classic cuts,
+          modern fits — quietly made, honestly priced.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#collections">View the collections</a>
+          <a class="btn btn--ghost" href="#visit">Visit the showroom</a>
+        </div>
+
+        <div class="hero__rating" aria-label="Customer rating">
+          <div class="hero__rating-stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 8.6 2 9.3l5.5 4.9L5.8 22 12 18.3 18.2 22l-1.7-7.8L22 9.3l-7.2-.7Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 8.6 2 9.3l5.5 4.9L5.8 22 12 18.3 18.2 22l-1.7-7.8L22 9.3l-7.2-.7Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 8.6 2 9.3l5.5 4.9L5.8 22 12 18.3 18.2 22l-1.7-7.8L22 9.3l-7.2-.7Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 8.6 2 9.3l5.5 4.9L5.8 22 12 18.3 18.2 22l-1.7-7.8L22 9.3l-7.2-.7Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.2 8.6 2 9.3l5.5 4.9L5.8 22 12 18.3 18.2 22l-1.7-7.8L22 9.3l-7.2-.7Z"/></svg>
+          </div>
+          <span><strong>4.5</strong> · 158 Google reviews</span>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#marquee" aria-label="Scroll down">
+        <span>Scroll</span>
+        <svg viewBox="0 0 12 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 1v22M1 18l5 5 5-5"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ Marquee ============ -->
+    <section class="marquee" id="marquee" aria-label="Featured categories">
+      <div class="marquee__track" aria-hidden="true">
+        <div class="marquee__row">
+          <span>Sherwani</span><span class="dot">●</span>
+          <span>Prince Coat</span><span class="dot">●</span>
+          <span>Shalwar Kameez</span><span class="dot">●</span>
+          <span>Waistcoat</span><span class="dot">●</span>
+          <span>Western Suiting</span><span class="dot">●</span>
+          <span>Plus Sizes</span><span class="dot">●</span>
+          <span>Accessories</span><span class="dot">●</span>
+          <span>Sportswear</span><span class="dot">●</span>
+        </div>
+        <div class="marquee__row" aria-hidden="true">
+          <span>Sherwani</span><span class="dot">●</span>
+          <span>Prince Coat</span><span class="dot">●</span>
+          <span>Shalwar Kameez</span><span class="dot">●</span>
+          <span>Waistcoat</span><span class="dot">●</span>
+          <span>Western Suiting</span><span class="dot">●</span>
+          <span>Plus Sizes</span><span class="dot">●</span>
+          <span>Accessories</span><span class="dot">●</span>
+          <span>Sportswear</span><span class="dot">●</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="about" id="about" aria-label="About the house">
+      <div class="about__inner">
+        <div class="about__copy reveal">
+          <p class="kicker">The House · Since the early 2000s</p>
+          <h2 class="section-title">
+            Classic tailoring,<br/>
+            <em>modern fit.</em>
+          </h2>
+          <div class="about__body">
+            <p>
+              The Top Man Collection is Peshawar's address for men who care how
+              the cloth sits on the shoulder. We curate menswear for the wedding
+              party and the working week — sherwanis and prince coats for the
+              big day; kameez, waistcoats and suiting for the days around it.
+            </p>
+            <p>
+              Every piece is selected for fabric, cut and finish before it
+              reaches the floor. Transparent pricing. Honest service. The kind
+              of showroom you bring your father to — and your son later.
+            </p>
+          </div>
+          <dl class="about__stats">
+            <div><dt>158</dt><dd>Google reviews</dd></div>
+            <div><dt>4.5/5</dt><dd>Customer rating</dd></div>
+            <div><dt>9–11</dt><dd>Open daily</dd></div>
+          </dl>
+        </div>
+
+        <aside class="about__portrait reveal">
+          <div class="portrait-frame">
+            <div class="portrait-frame__photo">
+              <img src="https://lh3.googleusercontent.com/p/AF1QipPk4l91bpbIj-N73VbwtfhzR5IKoFBAOPiATe3e=s1200"
+                   alt="Inside The Top Man Collection showroom, Peshawar"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('portrait-frame__photo--missing')"/>
+            </div>
+            <div class="portrait-frame__card">
+              <div class="portrait-frame__crest" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="0.8">
+                  <circle cx="40" cy="40" r="32"/>
+                  <circle cx="40" cy="40" r="26" stroke-dasharray="2 4"/>
+                  <text x="40" y="35" text-anchor="middle" font-family="Cormorant Garamond" font-size="9" font-style="italic" fill="currentColor" stroke="none">est.</text>
+                  <text x="40" y="50" text-anchor="middle" font-family="Cormorant Garamond" font-size="14" font-weight="500" fill="currentColor" stroke="none">TMC</text>
+                </svg>
+              </div>
+              <p class="portrait-frame__caption">
+                <em>Town Tower</em><br/>
+                Jehangir Abad Stop<br/>
+                Main University Road<br/>
+                Peshawar 25000
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ Collections grid ============ -->
+    <section class="collections" id="collections" aria-label="Collections">
+      <header class="section-head reveal">
+        <p class="kicker">The collections</p>
+        <h2 class="section-title">Six rooms.<br/><em>One house.</em></h2>
+        <p class="section-lede">From wedding-day formality to everyday wear, every category lives in its own space — selected for fabric weight, drape, and how it moves.</p>
+      </header>
+
+      <ul class="collections__grid">
+        <li class="card card--sherwani reveal" id="sherwani">
+          <a href="#sherwani">
+            <div class="card__media">
+              <div class="card__pattern card__pattern--damask" aria-hidden="true"></div>
+              <img class="card__photo"
+                   src="https://lh3.googleusercontent.com/p/AF1QipOLOOqnYZ21SlDae1ogH6-UZZrAaWh3rr39k6dA=s800"
+                   alt="Sherwani from The Top Man Collection"
+                   loading="lazy"
+                   onerror="this.remove()"/>
+              <span class="card__index">01</span>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">For the groom</p>
+              <h3 class="card__title">Sherwani</h3>
+              <p class="card__desc">Long, structured, embroidered. The piece the photographs were made for.</p>
+              <span class="card__cta">Explore <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></span>
+            </div>
+          </a>
+        </li>
+
+        <li class="card card--coat reveal" id="prince-coat">
+          <a href="#prince-coat">
+            <div class="card__media">
+              <div class="card__pattern card__pattern--diag" aria-hidden="true"></div>
+              <img class="card__photo"
+                   src="https://lh3.googleusercontent.com/p/AF1QipN5isiwTlES-m8-Q0auU3IKLMl0kjLMiIPU3qhp=s800"
+                   alt="Prince coat from The Top Man Collection"
+                   loading="lazy"
+                   onerror="this.remove()"/>
+              <span class="card__index">02</span>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">For the wedding party</p>
+              <h3 class="card__title">Prince Coat</h3>
+              <p class="card__desc">Velvet, jacquard, raw silk. Cut close through the body, easy through the shoulder.</p>
+              <span class="card__cta">Explore <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></span>
+            </div>
+          </a>
+        </li>
+
+        <li class="card card--kameez reveal" id="kameez">
+          <a href="#kameez">
+            <div class="card__media">
+              <div class="card__pattern card__pattern--weave" aria-hidden="true"></div>
+              <img class="card__photo"
+                   src="https://lh3.googleusercontent.com/p/AF1QipNmgdyvP42l99FuGrc2BpombbglC_OkmiGIuHn0=s800"
+                   alt="Shalwar kameez from The Top Man Collection"
+                   loading="lazy"
+                   onerror="this.remove()"/>
+              <span class="card__index">03</span>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">For the everyday</p>
+              <h3 class="card__title">Shalwar Kameez</h3>
+              <p class="card__desc">Lawn, wash &amp; wear, premium cotton. Ready-to-wear and stitched-to-measure.</p>
+              <span class="card__cta">Explore <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></span>
+            </div>
+          </a>
+        </li>
+
+        <li class="card card--waistcoat reveal" id="waistcoat">
+          <a href="#waistcoat">
+            <div class="card__media">
+              <div class="card__pattern card__pattern--herringbone" aria-hidden="true"></div>
+              <img class="card__photo"
+                   src="https://lh3.googleusercontent.com/p/AF1QipNrtor0F31e0UlVF9XqJhJqi-J-VPKU-4xN6rLe=s800"
+                   alt="Waistcoat from The Top Man Collection"
+                   loading="lazy"
+                   onerror="this.remove()"/>
+              <span class="card__index">04</span>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">For the evening</p>
+              <h3 class="card__title">Waistcoat</h3>
+              <p class="card__desc">Over the kameez or under the jacket — the single piece that does the most.</p>
+              <span class="card__cta">Explore <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></span>
+            </div>
+          </a>
+        </li>
+
+        <li class="card card--western reveal" id="western">
+          <a href="#western">
+            <div class="card__media">
+              <div class="card__pattern card__pattern--pinstripe" aria-hidden="true"></div>
+              <img class="card__photo"
+                   src="https://lh3.googleusercontent.com/p/AF1QipPR9oeKPyb3Qeqf-P26BA5ysQ8PrDpU9PORqZF_=s800"
+                   alt="Western tailoring from The Top Man Collection"
+                   loading="lazy"
+                   onerror="this.remove()"/>
+              <span class="card__index">05</span>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">For the office</p>
+              <h3 class="card__title">Western Tailoring</h3>
+              <p class="card__desc">Two-piece and three-piece suiting, shirts, trousers. Quiet, considered, fit-led.</p>
+              <span class="card__cta">Explore <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></span>
+            </div>
+          </a>
+        </li>
+
+        <li class="card card--plus reveal" id="plus">
+          <a href="#plus">
+            <div class="card__media">
+              <div class="card__pattern card__pattern--dots" aria-hidden="true"></div>
+              <img class="card__photo"
+                   src="https://lh3.googleusercontent.com/p/AF1QipPyUlECqqhV22vgHLUPDUECfGSSR-49IIh7AkKF=s800"
+                   alt="Plus-size menswear from The Top Man Collection"
+                   loading="lazy"
+                   onerror="this.remove()"/>
+              <span class="card__index">06</span>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">For every shoulder</p>
+              <h3 class="card__title">Plus Size</h3>
+              <p class="card__desc">Sizes up through 6XL, in every category. Cut and graded with the same care as the rest.</p>
+              <span class="card__cta">Explore <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ Bridal feature band ============ -->
+    <section class="bridal" id="bridal" aria-label="Wedding and bridal tailoring">
+      <div class="bridal__bg" aria-hidden="true">
+        <div class="bridal__bg-pattern"></div>
+        <div class="bridal__bg-grain"></div>
+      </div>
+      <div class="bridal__inner">
+        <p class="kicker kicker--light">The wedding house</p>
+        <h2 class="bridal__title">
+          The piece you will be<br/>
+          photographed in for<br/>
+          <em>the rest of your life.</em>
+        </h2>
+        <p class="bridal__sub">
+          Our sherwani and prince-coat collections are curated for the
+          mehndi, the baraat, the valima, and every wedding you'll be invited
+          to next year. Book a fitting — bring your father, your brother, your
+          best friend. We'll take it from there.
+        </p>
+        <div class="bridal__cta">
+          <a href="tel:+923107744443" class="btn btn--gold">Book a fitting</a>
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" class="btn btn--ghost btn--ghost-dark">See on Instagram <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg></a>
+        </div>
+
+        <ul class="bridal__list" role="list">
+          <li><span>—</span> Mehndi sets — embroidered kurta &amp; shalwar</li>
+          <li><span>—</span> Baraat sherwani — silk, velvet, jacquard</li>
+          <li><span>—</span> Valima prince coats — wool blend, structured</li>
+          <li><span>—</span> Coordinating waistcoats for the wedding party</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Feed (Instagram-style) ============ -->
+    <section class="feed" id="feed" aria-label="From the feed">
+      <header class="section-head section-head--center reveal">
+        <p class="kicker">From the showroom floor</p>
+        <h2 class="section-title">
+          <span class="feed__handle">
+            <svg class="feed__handle-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/>
+            </svg>
+            @thetopmancollection
+          </span>
+        </h2>
+        <p class="section-lede">Eighty-one looks on the feed and counting. New pieces drop most weeks — wedding day, weekend, and the days in between.</p>
+      </header>
+
+      <ul class="feed__grid">
+        <li class="feed__tile reveal">
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" aria-label="View on Instagram">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipPk4l91bpbIj-N73VbwtfhzR5IKoFBAOPiATe3e=s640"
+                 alt="From The Top Man Collection on Instagram"
+                 loading="lazy"
+                 onerror="this.parentElement.classList.add('feed__tile--missing')"/>
+            <span class="feed__tile-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </span>
+          </a>
+        </li>
+        <li class="feed__tile reveal">
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" aria-label="View on Instagram">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipO-o3w8Kx7kNPB4o6rs4GidaMY0pCqPmD9qfxKI=s640"
+                 alt="From The Top Man Collection on Instagram"
+                 loading="lazy"
+                 onerror="this.parentElement.classList.add('feed__tile--missing')"/>
+            <span class="feed__tile-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </span>
+          </a>
+        </li>
+        <li class="feed__tile reveal">
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" aria-label="View on Instagram">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipMEDls8MEwt7LNOpTdyZHuOiFt1VuIHChXXpOFa=s640"
+                 alt="From The Top Man Collection on Instagram"
+                 loading="lazy"
+                 onerror="this.parentElement.classList.add('feed__tile--missing')"/>
+            <span class="feed__tile-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </span>
+          </a>
+        </li>
+        <li class="feed__tile reveal">
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" aria-label="View on Instagram">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipNyEUi-CGdK7nuElfI-irEny0Irb0mdcBV8BG2p=s640"
+                 alt="From The Top Man Collection on Instagram"
+                 loading="lazy"
+                 onerror="this.parentElement.classList.add('feed__tile--missing')"/>
+            <span class="feed__tile-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </span>
+          </a>
+        </li>
+        <li class="feed__tile reveal">
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" aria-label="View on Instagram">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipMYCK49xd-AR7O5ClwzyT4XIVtg9HNzC8E8f63f=s640"
+                 alt="From The Top Man Collection on Instagram"
+                 loading="lazy"
+                 onerror="this.parentElement.classList.add('feed__tile--missing')"/>
+            <span class="feed__tile-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </span>
+          </a>
+        </li>
+        <li class="feed__tile reveal">
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener" aria-label="View on Instagram">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipN-aeV3-TGqIzjR_M2EOGoXfvuGlWFYCJ0QKPN-=s640"
+                 alt="From The Top Man Collection on Instagram"
+                 loading="lazy"
+                 onerror="this.parentElement.classList.add('feed__tile--missing')"/>
+            <span class="feed__tile-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="feed__cta reveal">
+        <a class="btn btn--ghost" href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener">
+          Follow on Instagram
+          <svg viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 6h22M16 1l6 5-6 5"/></svg>
+        </a>
+        <p class="feed__cta-meta">12K followers · 81 posts</p>
+      </div>
+    </section>
+
+    <!-- ============ Testimonials ============ -->
+    <section class="reviews" id="reviews" aria-label="Customer reviews">
+      <header class="section-head section-head--center reveal">
+        <p class="kicker">From the showroom floor</p>
+        <h2 class="section-title">158 reviews.<br/><em>4.5 stars.</em></h2>
+      </header>
+
+      <div class="reviews__grid">
+        <figure class="review reveal">
+          <div class="review__stars" aria-label="Five stars">★ ★ ★ ★ ★</div>
+          <blockquote>
+            <p>The Top Man Collection has an excellent variety of stylish and well-stitched suits. Quality fabric, elegant designs, and professional service make it a great choice for formal and wedding wear. Highly recommended.</p>
+          </blockquote>
+          <figcaption>
+            <span class="review__name">Khan J.</span>
+            <span class="review__src">Google review</span>
+          </figcaption>
+        </figure>
+
+        <figure class="review review--feature reveal">
+          <div class="review__stars" aria-label="Five stars">★ ★ ★ ★ ★</div>
+          <blockquote>
+            <p>If you're looking for style, elegance, and premium quality all in one place, Top Man Collection is the ultimate destination. A true blend of class and fashion — definitely worth every purchase.</p>
+          </blockquote>
+          <figcaption>
+            <span class="review__name">Huzayfa K.</span>
+            <span class="review__src">Google review</span>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="review__stars" aria-label="Five stars">★ ★ ★ ★ ★</div>
+          <blockquote>
+            <p>I like all the stuff because the stuff is so good. For example sherwani, prince coat and t-shirts are available in The Top Man Collection.</p>
+          </blockquote>
+          <figcaption>
+            <span class="review__name">Saqib K.</span>
+            <span class="review__src">Google review</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Visit ============ -->
+    <section class="visit" id="visit" aria-label="Visit the showroom">
+      <div class="visit__inner">
+        <div class="visit__copy reveal">
+          <p class="kicker">Pay us a visit</p>
+          <h2 class="section-title">Town Tower,<br/><em>Peshawar.</em></h2>
+          <p class="visit__lede">
+            Walk in any day. No appointment needed for browsing — for fittings
+            and wedding parties, call ahead and we'll set the room aside.
+          </p>
+
+          <dl class="visit__details">
+            <div>
+              <dt>Address</dt>
+              <dd>
+                Town Tower, Jehangir Abad Stop<br/>
+                Main University Road<br/>
+                Peshawar 25000, Pakistan
+              </dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>
+                Open every day<br/>
+                9:00 am — 11:00 pm
+              </dd>
+            </div>
+            <div>
+              <dt>Phone &amp; WhatsApp</dt>
+              <dd>
+                <a href="tel:+923107744443">+92 310 7744443</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Social</dt>
+              <dd>
+                <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener">Instagram</a>,
+                <a href="https://www.facebook.com/topmcollection/" target="_blank" rel="noopener">Facebook</a>,
+                <a href="https://www.tiktok.com/@thetopmancollection" target="_blank" rel="noopener">TikTok</a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="visit__cta">
+            <a class="btn btn--primary" href="tel:+923107744443">Call the showroom</a>
+            <a class="btn btn--ghost" href="https://maps.google.com/?q=Town+Tower+Jehangir+Abad+Peshawar" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+
+        <aside class="visit__map reveal" aria-label="Showroom map">
+          <div class="visit__map-frame">
+            <div class="visit__map-grid"></div>
+            <svg class="visit__map-road" viewBox="0 0 400 400" aria-hidden="true">
+              <path d="M0 250 Q 100 240 180 220 T 400 180" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" opacity="0.4"/>
+              <path d="M210 0 L 200 400" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.25"/>
+              <path d="M0 120 L 400 130" fill="none" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+            </svg>
+            <div class="visit__map-pin" aria-hidden="true">
+              <span class="visit__map-pin-dot"></span>
+              <span class="visit__map-pin-ring"></span>
+            </div>
+            <div class="visit__map-label">
+              <p class="visit__map-label-title">The Top Man Collection</p>
+              <p class="visit__map-label-sub">Town Tower · Jehangir Abad Stop</p>
+            </div>
+            <p class="visit__map-tag">Peshawar, 25000</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__wordmark">The Top Man Collection</p>
+        <p class="footer__urdu" aria-hidden="true">ٹاپ مین کلیکشن</p>
+        <p class="footer__tag">Heritage menswear, tailored in Peshawar.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <div>
+          <h4>Shop</h4>
+          <a href="#sherwani">Sherwani</a>
+          <a href="#prince-coat">Prince Coat</a>
+          <a href="#kameez">Shalwar Kameez</a>
+          <a href="#waistcoat">Waistcoat</a>
+        </div>
+        <div>
+          <h4>Also at TMC</h4>
+          <a href="#western">Western Tailoring</a>
+          <a href="#plus">Plus Sizes</a>
+          <a href="#bridal">Wedding House</a>
+          <a href="#about">About</a>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <a href="tel:+923107744443">+92 310 7744443</a>
+          <a href="https://maps.google.com/?q=Town+Tower+Jehangir+Abad+Peshawar" target="_blank" rel="noopener">Directions</a>
+          <span>Open 9am — 11pm</span>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <a href="https://www.instagram.com/thetopmancollection/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/topmcollection/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.tiktok.com/@thetopmancollection" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> The Top Man Collection · Town Tower, Peshawar</p>
+      <p class="footer__credit">Site design — heritage edition</p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=1" defer></script>
+</body>
+</html>
